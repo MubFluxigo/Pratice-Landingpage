@@ -2,11 +2,12 @@ export default function Marquee() {
   const words = ['Premium', 'Innovative', 'Trusted', 'Global', 'Considered', 'Timeless']
 
   return (
-    <section style={{
+    <section  style={{
       borderTop: '1px solid var(--border)',
       borderBottom: '1px solid var(--border)',
       padding: '24px 0',
       overflow: 'hidden',
+      paddingTop:'80px'
     }}>
       <div className="marquee-track">
         {[...words, ...words, ...words].map((w, i) => (
